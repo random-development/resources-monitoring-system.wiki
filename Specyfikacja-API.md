@@ -55,6 +55,7 @@ Example response:
         ]
     }
 
+
 ## GET `/resources/:resourceName/metrics`
 Lists resource metrics.
 
