@@ -1,1 +1,94 @@
-Tutaj napiszemy specyfikację API.
+# General info
+
+## Resource 
+Represents a single entity in the system for which various metrics are collected. For example: this can  be a single machine.
+
+Properties:
+- name (string)
+
+Resource has various metrics assigned to it.
+
+## Metric
+Properties:
+- name (string)
+- type (string: "normal"/"complex")
+
+Metric has various measurements.
+
+## Measurement
+
+Properties:
+- time (timestamp)
+- value (float)
+
+# Monitor
+
+## GET `/resources`
+Lists all resources.
+
+Example response:
+
+    [
+        {
+            "name": "resourceName",
+            "metrics": [
+                {
+                    name: "cpu",
+                    type: "normal"
+                }
+            ]
+        }
+    ]
+
+## GET `/resources/:resourceName`
+Returns info about a single resource.
+
+Example response:
+
+    {
+        "name": "resourceName",
+        "metrics": [
+            {
+                name: "cpu",
+                type: "normal"
+            }
+        ]
+    }
+
+## GET `/resources/:resourceName/metrics`
+Lists resource metrics.
+
+Example response:
+
+    [
+        {
+            name: "cpu",
+            type: "normal"
+        }
+    ]
+
+## GET `/resources/:resourceName/metrics/:metricName`
+Returns info about a single metric.
+
+Example response:
+
+    {
+        name: "cpu",
+        type: "normal"
+    }
+
+## GET `/resources/:resourceName/metrics/:metricName/measurements`
+Lists metric measurements.
+
+Query params:
+- from (timestamp)
+- to (timestamp)
+
+Example response:
+
+    [
+        {
+            time: 1234567890,
+            value: 11.1
+        }
+    ]
