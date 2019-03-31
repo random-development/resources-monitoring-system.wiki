@@ -21,6 +21,9 @@ Properties:
 - time (timestamp)
 - value (float)
 
+# Auth server
+At this point we are not defining an API, this will be implementation based.
+
 # Monitor
 
 ## GET `/resources`
