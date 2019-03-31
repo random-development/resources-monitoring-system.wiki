@@ -92,3 +92,12 @@ Example response:
             value: 11.1
         }
     ]
+
+## WEBSOCKET `/resources/:resourceName/metrics/:metricName/measurements`
+
+Can be used to add measurements for a normal metric. The moment a connection is established a resource and a measurement are created.
+    
+    {
+        time: 1234567890,
+        value: 11.1
+    }
