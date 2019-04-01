@@ -26,7 +26,7 @@ Properties:
 - value (float)
 
 # Auth server
-At this point we are not defining an API, this will be implementation based.
+At this point we are not defining an API, this will be implementation based (OAuth 2.0).
 
 # Monitor
 
