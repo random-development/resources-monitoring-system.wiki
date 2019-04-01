@@ -86,7 +86,7 @@ Example request:
         userId: "userId",
         sourceMetric: "cpu",
         period: 3600,
-        interval: 60,
+        interval: 60
     }
 
 ## GET `/resources/:resourceName/metrics/:metricName`
