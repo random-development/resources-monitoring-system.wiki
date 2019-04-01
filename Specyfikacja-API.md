@@ -114,11 +114,12 @@ Example response:
 Removes a complex metric, if this is not a complex metric returns 400 Bad Request.
 
 ## GET `/resources/:resourceName/metrics/:metricName/measurements`
-Lists metric measurements.
+Lists metric measurements. Sorted from newest to oldest.
 
 Query params:
 - from (timestamp)
 - to (timestamp)
+- limit (int)
 
 Example response:
 
