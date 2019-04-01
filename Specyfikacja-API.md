@@ -12,6 +12,10 @@ Resource has various metrics assigned to it.
 Properties:
 - name (string)
 - type (string: "normal"/"complex")
+- userId? (string, only for "complex")
+- sourceMetric? (string, only for "complex")
+- period? (float, only for "complex")
+- interval? (float, only for "complex")
 
 Metric has various measurements.
 
@@ -71,6 +75,20 @@ Example response:
         }
     ]
 
+
+## POST `/resources/:resourceName/metrics`
+Creates a complex metric.
+
+Example request:
+
+    {
+        name: "complexMeasurement",
+        userId: "userId",
+        sourceMetric: "cpu",
+        period: 3600,
+        interval: 60,
+    }
+
 ## GET `/resources/:resourceName/metrics/:metricName`
 Returns info about a single metric.
 
@@ -80,6 +98,20 @@ Example response:
         name: "cpu",
         type: "normal"
     }
+
+Example response:
+
+    {
+        name: "cpu",
+        type: "complex",
+        userId: "userId",
+        sourceMetric: "cpu",
+        period: 3600,
+        interval: 60,
+    }
+
+## DELETE `/resources/:resourceName/metrics/:metricName`
+Removes a complex metric, if this is not a complex metric returns 400 Bad Request.
 
 ## GET `/resources/:resourceName/metrics/:metricName/measurements`
 Lists metric measurements.
