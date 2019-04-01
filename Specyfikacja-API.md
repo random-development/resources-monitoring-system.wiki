@@ -22,7 +22,7 @@ Metric has various measurements.
 ## Measurement
 
 Properties:
-- time (timestamp)
+- time (float, timestamp)
 - value (float)
 
 # Auth server
