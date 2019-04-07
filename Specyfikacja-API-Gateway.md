@@ -174,10 +174,13 @@ Example response:<br>
 2nd column: timestamp<br>
 3rd column: measurement value<br>
 
-    [
+{
+    "columns": ["order", "timestamp", "value"],
+    "data": [
         ["1", "1554663615", "213"],
         ["2", "1554663616", "214"],
         ["3", "1554663617", "215"],
         ["4", "1554663618", "264"],
         ["5", "1554663619", "214"]
     ]
+}
