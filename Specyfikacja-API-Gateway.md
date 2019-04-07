@@ -1,3 +1,7 @@
+#Mock config 
+ https://github.com/random-development/resources-monitoring-system/blob/master/mock-gateway.json
+https://mockoon.com/ < ściągamy program, instalujemy, uruchamiamy, w menu 'Tools' wybieramy 'Import all environments from file' , wskazujemy powyższy json i uruchamiamy serwer mock
+
 # General info
 
 ## Monitor
