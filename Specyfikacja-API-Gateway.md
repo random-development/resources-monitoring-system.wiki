@@ -170,10 +170,14 @@ Query params:
 - limit (int)
 
 Example response:
+1st column: order
+2nd column: timestamp
+3rd column: measurement value
 
     [
-        {
-            "time": 1234567890,
-            "value": 11.1
-        }
+        ["1", "1554663615", "213"],
+        ["2", "1554663616", "214"],
+        ["3", "1554663617", "215"],
+        ["4", "1554663618", "264"],
+        ["5", "1554663619", "214"]
     ]
