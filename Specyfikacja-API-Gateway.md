@@ -52,16 +52,16 @@ Example response:
                         "name": "resourceName",
                         "metrics": [
                             {
-                                name: "cpu",
-                                type: "normal"
+                                "name": "cpu",
+                                "type": "normal"
                             },  
                             {
-                                name: "cpu",
-                                type: "complex",
-                                userId: "userId",
-                                sourceMetric: "cpu",
-                                period: 3600,
-                                interval: 60
+                                "name": "cpu",
+                                "type": "complex",
+                                "userId": "userId",
+                                "sourceMetric": "cpu",
+                                "period": 3600,
+                                "interval": 60
                             }
                       ]
                 }
@@ -79,8 +79,8 @@ Example response:
             "name": "resourceName",
             "metrics": [
                 {
-                    name: "cpu",
-                    type: "normal"
+                    "name": "cpu",
+                    "type": "normal"
                 }
             ]
         }
@@ -95,8 +95,8 @@ Example response:
         "name": "resourceName",
         "metrics": [
             {
-                name: "cpu",
-                type: "normal"
+                "name": "cpu",
+                "type": "normal"
             }
         ]
     }
@@ -109,8 +109,8 @@ Example response:
 
     [
         {
-            name: "cpu",
-            type: "normal"
+            "name": "cpu",
+            "type": "normal"
         }
     ]
 
@@ -128,11 +128,11 @@ Body params:
 Example request:
 
     {
-        name: "complexMeasurement",
-        userId: "userId",
-        sourceMetric: "cpu",
-        period: 3600,
-        interval: 60
+        "name": "complexMeasurement",
+        "userId": "userId",
+        "sourceMetric": "cpu",
+        "period": 3600,
+        "interval": 60
     }
     
 In case of successful creation, status 200 is returned
@@ -143,19 +143,19 @@ Returns info about a single metric.
 Example response:
 
     {
-        name: "cpu",
-        type: "normal"
+        "name": "cpu",
+        "type": "normal"
     }
 
 Example response:
 
     {
-        name: "cpu",
-        type: "complex",
-        userId: "userId",
-        sourceMetric: "cpu",
-        period: 3600,
-        interval: 60
+        "name": "cpu",
+        "type": "complex",
+        "userId": "userId",
+        "sourceMetric": "cpu",
+        "period": 3600,
+        "interval": 60
     }
 
 ## DELETE `monitors/:monitorName/resources/:resourceName/metrics/:metricName`
@@ -173,7 +173,7 @@ Example response:
 
     [
         {
-            time: 1234567890,
-            value: 11.1
+            "time": 1234567890,
+            "value": 11.1
         }
     ]
