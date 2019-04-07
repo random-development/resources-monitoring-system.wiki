@@ -169,10 +169,10 @@ Query params:
 - to (timestamp)
 - limit (int)
 
-Example response:
-1st column: order
-2nd column: timestamp
-3rd column: measurement value
+Example response:<br>
+1st column: order<br>
+2nd column: timestamp<br>
+3rd column: measurement value<br>
 
     [
         ["1", "1554663615", "213"],
