@@ -44,8 +44,9 @@ Lists all monitors.
 Example response:
 
     [
-        "name": "monitorName",
-        "resources": 
+        {
+            "name": "monitorName",
+            "resources": 
             [
                 {
                         "name": "resourceName",
