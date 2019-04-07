@@ -63,6 +63,7 @@ Example response:
                                 period: 3600,
                                 interval: 60
                             }
+                      ]
                 }
             ]
         }
