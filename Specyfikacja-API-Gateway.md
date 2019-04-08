@@ -1,3 +1,31 @@
+# Mock online
+
+Mock dostępny pod adresem: http://www.amock.io/api/Hibron/
+
+http://www.amock.io/api/Hibron/monitors <br>
+http://www.amock.io/api/Hibron/monitors/monitor_hdmi <br>
+http://www.amock.io/api/Hibron/monitors/monitor_komplex <br>
+http://www.amock.io/api/Hibron/monitors/monitor_dsub <br>
+http://www.amock.io/api/Hibron/monitors/monitor_bez_kompa <br>
+http://www.amock.io/api/Hibron/monitors/monitor_hdmi/resources/komp_pod_biurkiem <br>
+http://www.amock.io/api/Hibron/monitors/monitor_hdmi/resources/komp_za_sciana <br>
+http://www.amock.io/api/Hibron/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp <br>
+http://www.amock.io/api/Hibron/monitors/monitor_dsub/resources/komputer_w_stodole <br>
+http://www.amock.io/api/Hibron/monitors/monitor_hdmi/resources/komp_pod_biurkiem/metrics <br>
+http://www.amock.io/api/Hibron/monitors/monitor_hdmi/resources/komp_za_sciana/metrics <br>
+http://www.amock.io/api/Hibron/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp/metrics <br>
+http://www.amock.io/api/Hibron/monitors/monitor_dsub/resources/komputer_w_stodole/metrics <br>
+http://www.amock.io/api/Hibron/monitors/monitor_hdmi/resources/komp_pod_biurkiem/metrics/cpu	 <br>
+http://www.amock.io/api/Hibron/monitors/monitor_hdmi/resources/komp_za_sciana/metrics/temp <br>
+http://www.amock.io/api/Hibron/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp/metrics/temp <br>
+http://www.amock.io/api/Hibron/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp/metrics/cpuk <br>
+http://www.amock.io/api/Hibron/monitors/monitor_dsub/resources/komputer_w_stodole/metrics/cpu <br>
+http://www.amock.io/api/Hibron/monitors/monitor_hdmi/resources/komp_pod_biurkiem/metrics/cpu/measurements <br>
+http://www.amock.io/api/Hibron/monitors/monitor_hdmi/resources/komp_za_sciana/metrics/temp/measurements <br>
+http://www.amock.io/api/Hibron/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp/metrics/temp/measurements <br>
+http://www.amock.io/api/Hibron/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp/metrics/cpuk/measurements <br>
+http://www.amock.io/api/Hibron/monitors/monitor_dsub/resources/komputer_w_stodole/metrics/cpu/measurements <br>
+
 # Mock config 
  https://github.com/random-development/resources-monitoring-system/blob/master/mock-gateway.json <br>
 https://mockoon.com/ < ściągamy program, instalujemy, uruchamiamy, w menu 'Tools' wybieramy 'Import all environments from file' , wskazujemy powyższy json i uruchamiamy serwer mock
