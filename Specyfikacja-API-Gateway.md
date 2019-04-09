@@ -1,30 +1,32 @@
 # Mock online
 
 Mock dostępny pod adresem: http://www.amock.io/api/Hibron/
+oraz
+http://hibron.usermd.net:5000/mock/
 
-http://www.amock.io/api/Hibron/monitors <br>
-http://www.amock.io/api/Hibron/monitors/monitor_hdmi <br>
-http://www.amock.io/api/Hibron/monitors/monitor_komplex <br>
-http://www.amock.io/api/Hibron/monitors/monitor_dsub <br>
-http://www.amock.io/api/Hibron/monitors/monitor_bez_kompa <br>
-http://www.amock.io/api/Hibron/monitors/monitor_hdmi/resources/komp_pod_biurkiem <br>
-http://www.amock.io/api/Hibron/monitors/monitor_hdmi/resources/komp_za_sciana <br>
-http://www.amock.io/api/Hibron/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp <br>
-http://www.amock.io/api/Hibron/monitors/monitor_dsub/resources/komputer_w_stodole <br>
-http://www.amock.io/api/Hibron/monitors/monitor_hdmi/resources/komp_pod_biurkiem/metrics <br>
-http://www.amock.io/api/Hibron/monitors/monitor_hdmi/resources/komp_za_sciana/metrics <br>
-http://www.amock.io/api/Hibron/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp/metrics <br>
-http://www.amock.io/api/Hibron/monitors/monitor_dsub/resources/komputer_w_stodole/metrics <br>
-http://www.amock.io/api/Hibron/monitors/monitor_hdmi/resources/komp_pod_biurkiem/metrics/cpu	 <br>
-http://www.amock.io/api/Hibron/monitors/monitor_hdmi/resources/komp_za_sciana/metrics/temp <br>
-http://www.amock.io/api/Hibron/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp/metrics/temp <br>
-http://www.amock.io/api/Hibron/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp/metrics/cpuk <br>
-http://www.amock.io/api/Hibron/monitors/monitor_dsub/resources/komputer_w_stodole/metrics/cpu <br>
-http://www.amock.io/api/Hibron/monitors/monitor_hdmi/resources/komp_pod_biurkiem/metrics/cpu/measurements <br>
-http://www.amock.io/api/Hibron/monitors/monitor_hdmi/resources/komp_za_sciana/metrics/temp/measurements <br>
-http://www.amock.io/api/Hibron/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp/metrics/temp/measurements <br>
-http://www.amock.io/api/Hibron/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp/metrics/cpuk/measurements <br>
-http://www.amock.io/api/Hibron/monitors/monitor_dsub/resources/komputer_w_stodole/metrics/cpu/measurements <br>
+http://hibron.usermd.net:5000/mock/monitors <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_hdmi <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_komplex <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_dsub <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_bez_kompa <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_hdmi/resources/komp_pod_biurkiem <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_hdmi/resources/komp_za_sciana <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_dsub/resources/komputer_w_stodole <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_hdmi/resources/komp_pod_biurkiem/metrics <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_hdmi/resources/komp_za_sciana/metrics <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp/metrics <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_dsub/resources/komputer_w_stodole/metrics <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_hdmi/resources/komp_pod_biurkiem/metrics/cpu	 <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_hdmi/resources/komp_za_sciana/metrics/temp <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp/metrics/temp <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp/metrics/cpuk <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_dsub/resources/komputer_w_stodole/metrics/cpu <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_hdmi/resources/komp_pod_biurkiem/metrics/cpu/measurements <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_hdmi/resources/komp_za_sciana/metrics/temp/measurements <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp/metrics/temp/measurements <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_komplex/resources/przegrzewajacy_sie_komp/metrics/cpuk/measurements <br>
+http://hibron.usermd.net:5000/mock/monitors/monitor_dsub/resources/komputer_w_stodole/metrics/cpu/measurements <br>
 
 # Mock config 
  https://github.com/random-development/resources-monitoring-system/blob/master/mock-gateway.json <br>
