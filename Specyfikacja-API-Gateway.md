@@ -87,7 +87,9 @@ Example response:
                         "metrics": [
                             {
                                 "name": "cpu",
-                                "type": "normal"
+                                "type": "normal",
+                                "lastValue": 50,
+                                "time": 132456789
                             },  
                             {
                                 "name": "cpu",
@@ -95,7 +97,9 @@ Example response:
                                 "userId": "userId",
                                 "sourceMetric": "cpu",
                                 "period": 3600,
-                                "interval": 60
+                                "interval": 60,
+                                "lastValue": 80,
+                                "time": 132456788
                             }
                       ]
                 }
@@ -114,7 +118,9 @@ Example response:
             "metrics": [
                 {
                     "name": "cpu",
-                    "type": "normal"
+                    "type": "normal",
+                    "lastValue": 50,
+                    "time": 132456789
                 }
             ]
         }
@@ -130,7 +136,9 @@ Example response:
         "metrics": [
             {
                 "name": "cpu",
-                "type": "normal"
+                "type": "normal",
+                "lastValue": 50,
+                "time": 132456789
             }
         ]
     }
@@ -144,7 +152,9 @@ Example response:
     [
         {
             "name": "cpu",
-            "type": "normal"
+            "type": "normal",
+            "lastValue": 50,
+            "time": 132456789
         }
     ]
 
@@ -178,7 +188,9 @@ Example response:
 
     {
         "name": "cpu",
-        "type": "normal"
+        "type": "normal",
+        "lastValue": 50,
+        "time": 132456789
     }
 
 Example response:
@@ -189,7 +201,9 @@ Example response:
         "userId": "userId",
         "sourceMetric": "cpu",
         "period": 3600,
-        "interval": 60
+        "interval": 60,
+        "lastValue": 50,
+        "time": 132456789
     }
 
 ## DELETE `monitors/:monitorName/resources/:resourceName/metrics/:metricName`
