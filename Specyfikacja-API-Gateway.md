@@ -87,9 +87,7 @@ Example response:
                         "metrics": [
                             {
                                 "name": "cpu",
-                                "type": "normal",
-                                "lastValue": 50,
-                                "time": 132456789
+                                "type": "normal"
                             },  
                             {
                                 "name": "cpu",
@@ -97,9 +95,7 @@ Example response:
                                 "userId": "userId",
                                 "sourceMetric": "cpu",
                                 "period": 3600,
-                                "interval": 60,
-                                "lastValue": 80,
-                                "time": 132456788
+                                "interval": 60
                             }
                       ]
                 }
@@ -118,9 +114,7 @@ Example response:
             "metrics": [
                 {
                     "name": "cpu",
-                    "type": "normal",
-                    "lastValue": 50,
-                    "time": 132456789
+                    "type": "normal"
                 }
             ]
         }
@@ -136,9 +130,7 @@ Example response:
         "metrics": [
             {
                 "name": "cpu",
-                "type": "normal",
-                "lastValue": 50,
-                "time": 132456789
+                "type": "normal"
             }
         ]
     }
@@ -152,9 +144,7 @@ Example response:
     [
         {
             "name": "cpu",
-            "type": "normal",
-            "lastValue": 50,
-            "time": 132456789
+            "type": "normal"
         }
     ]
 
@@ -188,9 +178,7 @@ Example response:
 
     {
         "name": "cpu",
-        "type": "normal",
-        "lastValue": 50,
-        "time": 132456789
+        "type": "normal"
     }
 
 Example response:
@@ -201,9 +189,7 @@ Example response:
         "userId": "userId",
         "sourceMetric": "cpu",
         "period": 3600,
-        "interval": 60,
-        "lastValue": 50,
-        "time": 132456789
+        "interval": 60
     }
 
 ## DELETE `monitors/:monitorName/resources/:resourceName/metrics/:metricName`
@@ -218,17 +204,53 @@ Query params:
 - limit (int)
 
 Example response:<br>
-1st column: order<br>
-2nd column: timestamp<br>
-3rd column: measurement value<br>
+
 
     {
-        "columns": ["order", "timestamp", "value"],
-        "data": [
-            ["1", "1554663615", "213"],
-            ["2", "1554663616", "214"],
-            ["3", "1554663617", "215"],
-            ["4", "1554663618", "264"],
-            ["5", "1554663619", "214"]
-        ]
+        "name": "hostName2",
+        "type": "temp",
+        "lastValue": 99,
+        "time": 1554643619,
+        "timeData": [1554643615, 1554643616, 1554643617, 1554643618, 1554643619],
+        "valueData": [78, 88, 97, 98, 99]
     }
+
+
+## GET `/metrics`
+
+query parameters: 
+resources - list of resources. Separator between monitors is comma, between resources is :. 
+
+Jeśli ktoś chce pobrać wszystkie resource'y z danego monitora, to po przecinku podajemy monitor bez dwukropka from, to - timestampy resourceName - fragment nazwy type - typ measure
+
+Example:
+`/metrics?resources=monitor1:resource1,monitor1:resource2,monitor2,monitor3:resource1&from=12345678&to=12345890&resourceName=zeus&type=cpu`
+
+Example response:<br>
+
+[
+    {
+        "name": "hostName",
+        "type": "cpu",
+        "lastValue": 50,
+        "time": 1554663619,
+        "timeData": [1554663615, 1554663616, 1554663617, 1554663618, 1554663619],
+        "valueData": [213, 214, 215, 264, 214]
+    },
+    {
+        "name": "hostName2",
+        "type": "temp",
+        "lastValue": 99,
+        "time": 1554643619,
+        "timeData": [1554643615, 1554643616, 1554643617, 1554643618, 1554643619],
+        "valueData": [78, 88, 97, 98, 99]
+    },
+    {
+        "name": "trzeci",
+        "type": "temp",
+        "lastValue": 125,
+        "time": 1554643630,
+        "timeData": [1554643615, 1554643616, 1554643617, 1554643618, 1554643619, 1554643620, 1554643625, 1554643630],
+        "valueData": [78, 88, 97, 98, 99, 100, 120, 125]
+    }
+]
