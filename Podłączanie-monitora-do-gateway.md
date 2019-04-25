@@ -11,6 +11,7 @@ name - name of monitor
 url - url of monitor API
 
 Example:
+
     {
         "name": "monitor_dsub",
         "url": "http://hibron.usermd.net:5000/mock/monitors/monitor_dsub/"
@@ -25,6 +26,7 @@ name - name of monitor
 url - url of monitor API
 
 Example:
+
     {
         "name": "monitor_dsub",
         "url": "http://hibron.usermd.net:5000/mock/monitors/monitor_dsub/"
