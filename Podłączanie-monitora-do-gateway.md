@@ -1,5 +1,7 @@
 http://hibron.usermd.net:5000/monitor/manage
 
+Check working at: http://hibron.usermd.net:5000/gateway/monitors
+
 Connecting monitor to gateway
 
 ## POST `/monitor/manage`
