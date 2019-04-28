@@ -37,13 +37,7 @@ Example response:
 
     [
         {
-            "name": "resourceName",
-            "metrics": [
-                {
-                    name: "cpu",
-                    type: "normal"
-                }
-            ]
+            "name": "resourceName"
         }
     ]
 
