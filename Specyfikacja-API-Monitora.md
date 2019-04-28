@@ -130,7 +130,7 @@ Example response:
         }
     ]
 
-## WEBSOCKET `/resources/:resourceName/metrics/:metricName/measurements`
+## WEBSOCKET `/upload/:resourceName/metrics/:metricName`
 
 Can be used to add measurements for a normal metric. The moment a connection is established a resource and a metric are created. If this is a complex metric then `400 Bad Request` is returned.
     
