@@ -231,6 +231,7 @@ Example response:<br>
     [
         {
             "name": "hostName",
+            "resourceName": "komp_zepsuty",
             "type": "cpu",
             "lastValue": 50,
             "time": 1554663619,
@@ -239,6 +240,7 @@ Example response:<br>
         },
         {
             "name": "hostName2",
+            "resourceName": "komp_zepsuty",
             "type": "temp",
             "lastValue": 99,
             "time": 1554643619,
@@ -247,6 +249,7 @@ Example response:<br>
             },
         {
             "name": "trzeci",
+            "resourceName": "komp_zepsuty",
             "type": "temp",
             "lastValue": 125,
             "time": 1554643630,
