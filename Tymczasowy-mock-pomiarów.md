@@ -18,10 +18,10 @@ http://hibron.usermd.net:5000/gateway/metrics<br>
 -Filtr na monitor "te":<br>
 http://hibron.usermd.net:5000/gateway/metrics?resources=te<br>
 -Filtr na monitor "tet":<br>
-http://hibron.usermd.net:500<br>0/gateway/metrics?resources=tet
+http://hibron.usermd.net:5000/gateway/metrics?resources=tet<br>
 -Filtr na jeden resource z danego monitora:<br>
 http://hibron.usermd.net:5000/gateway/metrics?resources=te:komp_pod_biurkiem<br>
--Filtr na dwa resource z danego monitora:v
+-Filtr na dwa resource z danego monitora:<br>
 http://hibron.usermd.net:5000/gateway/metrics?resources=te:komp_pod_biurkiem:komp_za_sciana<br>
 -Filtry from i to, nie działają bo nie ma podłączonego prawdziwego monitora, ale można wpisywać w requeście:<br>
 http://hibron.usermd.net:5000/gateway/metrics?resources=te:komp_pod_biurkiem:komp_za_sciana&from=1&to=5<br>
