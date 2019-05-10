@@ -111,8 +111,8 @@ Removes a complex metric, if this is not a complex metric returns 400 Bad Reques
 Lists metric measurements. Sorted from newest to oldest.
 
 Query params:
-- from (timestamp)
-- to (timestamp)
+- from (int, unix timestamp)
+- to (int, unix timestamp)
 - limit (int)
 
 Example response:
