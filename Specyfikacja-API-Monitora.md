@@ -127,6 +127,8 @@ Example response:
 ## DELETE `/resources/:resourceName/metrics/:metricName`
 Removes a complex metric, if this is not a complex metric returns 400 Bad Request.
 
+Warning: This endpoint is not implemented and always returns `501 Not Implemented`.
+
 ## GET `/resources/:resourceName/metrics/:metricName/measurements`
 Lists metric measurements. Sorted from newest to oldest.
 
