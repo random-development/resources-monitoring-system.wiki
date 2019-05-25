@@ -30,6 +30,14 @@ At this point we are not defining an API, this will be implementation based (OAu
 
 # Monitor
 
+## Errors
+
+If an HTTPs status indicating an error is returned (4xx, 5xx) the response will most likely contain the following JSON object (as long as the source of the error is the monitor itself and not anything else situated along the path of the request):
+
+    {
+        "message": "A human-readable error message."
+    }
+
 ## GET `/resources`
 Lists all resources.
 
