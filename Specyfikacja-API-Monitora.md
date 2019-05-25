@@ -71,17 +71,29 @@ Example response:
 
 
 ## POST `/resources/:resourceName/metrics`
-Creates a complex metric.
+Creates or updates a complex metric.
 
 Example request:
 
     {
         name: "complexMeasurement",
+        type: "COMPLEX",
         userId: "userId",
         sourceMetric: "cpu",
         period: 3600,
         interval: 60
     }
+
+Returns the created complex metric.
+
+Parameters:
+
+- `name`, not nullable, string, can be a name of an existing or of a new complex metric
+- `type`, not nullable,  string, must be `"COMPLEX"`
+- `userId`, nullable, string
+- `sourceMetric`, not nullable, string, must be a name of a simple metric
+- `period`, not nullable, double, at least 1, unit seconds
+- `interval`, not nullable, double, at least 1, unit seconds
 
 ## GET `/resources/:resourceName/metrics/:metricName`
 Returns info about a single metric.
