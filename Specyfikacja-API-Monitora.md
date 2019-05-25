@@ -100,8 +100,8 @@ Parameters:
 - `type`, not nullable,  string, must be `"COMPLEX"`
 - `userId`, nullable, string
 - `sourceMetric`, not nullable, string, must be a name of a simple metric
-- `period`, not nullable, double, at least 1, unit seconds
-- `interval`, not nullable, double, at least 1, unit seconds
+- `period`, not nullable, int, at least 1, must be divisible by interval, unit seconds
+- `interval`, not nullable, int, at least 1, unit seconds
 
 ## GET `/resources/:resourceName/metrics/:metricName`
 Returns info about a single metric.
