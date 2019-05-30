@@ -14,12 +14,12 @@ Gdzie:
 * password=password to hasło autoryzacyjne użytkownika
 
 Otrzymujemy odpowiedź:
-`{`
-    `"access_token": "c13f4ac6-d15d-4ab9-a790-a62e862b112e",`
-    `"token_type": "bearer",`
-    `"expires_in": 43126,`
-    `"scope": "resource:read"`
-`}`
+`{
+    "access_token": "c13f4ac6-d15d-4ab9-a790-a62e862b112e",
+    "token_type": "bearer",
+    "expires_in": 43126,
+    "scope": "resource:read"
+}`
 
 Gdzie access_token to token, np. c13f4ac6-d15d-4ab9-a790-a62e862b112e
 Używamy go w komunikacji z gatewayem.
