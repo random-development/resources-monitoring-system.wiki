@@ -165,6 +165,7 @@ Example request:
         "name": "complexMeasurement",
         "userId": "userId",
         "sourceMetric": "cpu",
+        "type": "COMPLEX",
         "period": 3600,
         "interval": 60
     }
